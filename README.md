@@ -29,4 +29,4 @@ The dashboard provides an interactive view of revenue trends, product performanc
 3. Explore the interactive dashboard using slicers for Year and Country.  
 
 ## 📷 Dashboard Preview
-![Dashboard Preview](images/dashboard_preview.png)
+![Dashboard Preview](dashboard_preview.png)
