@@ -19,8 +19,8 @@ The dashboard provides an interactive view of revenue trends, product performanc
 
 ## 📁 Project Structure
 - `Financial_Dashboard.pbix` → Power BI dashboard file  
-- `dataset/financial_dataset.csv` → Raw dataset (if shareable)  
-- `images/dashboard_preview.png` → Dashboard preview (screenshot)  
+- `dataset/Finance_dataset.csv` → Raw dataset 
+- `images/dashboard_preview.png` → Dashboard preview  
 - `README.md` → Project documentation  
 
 ## 🚀 How to Use
